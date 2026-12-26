@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogSpace | Share Your Stories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">BlogSpace.</h2>
+
+        <nav class="nav-menu">
+            <button class="nav-item active" data-screen="home">🏠 Home</button>
+            <button class="nav-item" data-screen="explore">🔍 Explore</button>
+            <button class="nav-item" data-screen="create">✍️ Create</button>
+            <button class="nav-item" data-screen="notifications">🔔 Notifications</button>
+            <button class="nav-item" data-screen="profile">👤 Profile</button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button class="nav-item" data-screen="login">🔐 Login</button>
+            <button class="nav-item" data-screen="register">📝 Register</button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <input type="search" class="search-box"
+                   placeholder="Search stories...">
+            <div class="avatar">B</div>
+        </header>
+
+        <!-- HOME SCREEN -->
+        <section class="screen active" id="home">
+
+            <div class="hero">
+                <h1>Share Your Stories With The World.</h1>
+                <p>
+                    Discover amazing stories, share your thoughts,
+                    and connect with creative minds.
+                </p>
+                <button class="btn" data-screen="explore">
+                    Explore Stories
+                </button>
+            </div>
+
+            <h2 class="section-heading">Featured Stories</h2>
+
+            <div class="blog-grid">
+
+                <article class="blog-card" data-open-blog>
+                    <div class="blog-cover">🌍</div>
+                    <div class="blog-card-content">
+                        <div class="category-tag">TRAVEL</div>
+                        <h3>Discovering the Beauty of the World</h3>
+                        <p>Explore new places and experience different cultures.</p>
+                        <div class="blog-meta">
+                            <span>By Alex</span>
+                            <span>5 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-open-blog>
+                    <div class="blog-cover">💻</div>
+                    <div class="blog-card-content">
+                        <div class="category-tag">TECHNOLOGY</div>
+                        <h3>The Future of Technology</h3>
+                        <p>Discover how technology is changing our everyday lives.</p>
+                        <div class="blog-meta">
+                            <span>By John</span>
+                            <span>4 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-open-blog>
+                    <div class="blog-cover">🚀</div>
+                    <div class="blog-card-content">
+                        <div class="category-tag">LIFESTYLE</div>
+                        <h3>Small Steps Towards Big Dreams</h3>
+                        <p>Simple ideas that can inspire your everyday journey.</p>
+                        <div class="blog-meta">
+                            <span>By Sarah</span>
+                            <span>3 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- EXPLORE SCREEN -->
+        <section class="screen" id="explore">
+            <h1 class="page-heading">Explore Stories</h1>
+            <p class="page-description">
+                Find interesting articles from different categories.
+            </p>
+
+            <div class="blog-grid">
+                <article class="blog-card" data-open-blog>
+                    <div class="blog-cover">💻</div>
+                    <div class="blog-card-content">
+                        <div class="category-tag">TECHNOLOGY</div>
+                        <h3>Latest Technology Trends</h3>
+                        <p>Explore new ideas in the digital world.</p>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-open-blog>
+                    <div class="blog-cover">📚</div>
+                    <div class="blog-card-content">
+                        <div class="category-tag">EDUCATION</div>
+                        <h3>Learning Something New Every Day</h3>
+                        <p>Build knowledge through continuous learning.</p>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-open-blog>
+                    <div class="blog-cover">✈️</div>
+                    <div class="blog-card-content">
+                        <div class="category-tag">TRAVEL</div>
+                        <h3>Beautiful Places to Explore</h3>
+                        <p>Discover the beauty of travelling.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CREATE SCREEN -->
+        <section class="screen" id="create">
+            <h1 class="page-heading">Create a Story</h1>
+            <p class="page-description">
+                Share your ideas and experiences with readers.
+            </p>
+
+            <div class="form-container">
+                <form id="createPostForm">
+
+                    <div class="form-group">
+                        <label for="postTitle">Blog Title</label>
+                        <input class="form-control" id="postTitle"
+                               type="text" placeholder="Enter your blog title"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="postCategory">Category</label>
+                        <select class="form-control" id="postCategory" required>
+                            <option value="">Select Category</option>
+                            <option>Technology</option>
+                            <option>Education</option>
+                            <option>Travel</option>
+                            <option>Lifestyle</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="postImage">Cover Image URL (Optional)</label>
+                        <input class="form-control" id="postImage"
+                               type="url" placeholder="Paste image URL">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="postContent">Your Story</label>
+                        <textarea class="form-control" id="postContent"
+                                  placeholder="Write your story here..."
+                                  required></textarea>
+                    </div>
+
+                    <button class="btn" type="submit">Publish Story</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- NOTIFICATIONS SCREEN -->
+        <section class="screen" id="notifications">
+            <h1 class="page-heading">Notifications</h1>
+            <p class="page-description">Stay updated with your activity.</p>
+
+            <div class="notification">
+                <strong>👋 Welcome to BlogSpace!</strong>
+                <p>Start exploring stories and sharing your ideas.</p>
+            </div>
+
+            <div class="notification">
+                <strong>✨ Discover something new</strong>
+                <p>Explore articles from different categories.</p>
+            </div>
+        </section>
+
+        <!-- PROFILE SCREEN -->
+        <section class="screen" id="profile">
+            <h1 class="page-heading">My Profile</h1>
+
+            <div class="profile-card">
+                <div class="profile-avatar">U</div>
+                <h2>Your Name</h2>
+                <p class="page-description">Welcome to your BlogSpace profile.</p>
+                <p>My Stories: <strong id="profilePostCount">0</strong></p>
+            </div>
+
+            <h2 class="section-heading">My Posts</h2>
+            <div class="blog-grid" id="myPosts"></div>
+        </section>
+
+        <!-- BLOG DETAILS SCREEN -->
+        <section class="screen" id="blogDetails">
+            <div class="blog-detail">
+                <button class="btn btn-outline" data-screen="home">
+                    ← Back
+                </button>
+
+                <h1 id="detailTitle">Blog Title</h1>
+                <p class="page-description" id="detailAuthor">
+                    By BlogSpace Author
+                </p>
+
+                <div class="blog-body" id="detailContent">
+                    Select a story to read its content.
+                </div>
+
+                <h2 class="section-heading">Comments</h2>
+
+                <form id="commentForm">
+                    <div class="form-group">
+                        <textarea class="form-control" id="commentText"
+                                  placeholder="Write a comment..."
+                                  required></textarea>
+                    </div>
+                    <button class="btn" type="submit">Post Comment</button>
+                </form>
+
+                <div id="commentsList"></div>
+            </div>
+        </section>
+
+        <!-- LOGIN SCREEN -->
+        <section class="screen" id="login">
+            <div class="auth-screen">
+                <div class="form-container">
+                    <h1>Welcome Back!</h1>
+                    <p class="page-description">Login to your account.</p>
+
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="loginEmail">Email</label>
+                            <input class="form-control" id="loginEmail"
+                                   type="email" placeholder="Enter email"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <input class="form-control" id="loginPassword"
+                                   type="password" placeholder="Enter password"
+                                   required>
+                        </div>
+
+                        <button class="btn" type="submit">Login</button>
+                    </form>
+
+                    <p class="page-description">
+                        Don't have an account?
+                        <button class="nav-item" data-screen="register">
+                            Register
+                        </button>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- REGISTER SCREEN -->
+        <section class="screen" id="register">
+            <div class="auth-screen">
+                <div class="form-container">
+                    <h1>Create Account</h1>
+                    <p class="page-description">Join our blogging community.</p>
+
+                    <form id="registerForm">
+                        <div class="form-group">
+                            <label for="registerName">Full Name</label>
+                            <input class="form-control" id="registerName"
+                                   type="text" placeholder="Enter your name"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="registerEmail">Email</label>
+                            <input class="form-control" id="registerEmail"
+                                   type="email" placeholder="Enter email"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="registerPassword">Password</label>
+                            <input class="form-control" id="registerPassword"
+                                   type="password" placeholder="Create password"
+                                   required>
+                        </div>
+
+                        <button class="btn" type="submit">Create Account</button>
+                    </form>
+
+                    <p class="page-description">
+                        Already have an account?
+                        <button class="nav-item" data-screen="login">
+                            Login
+                        </button>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<!-- Mobile Bottom Navigation -->
+<nav class="mobile-nav">
+    <button class="nav-item active" data-screen="home">🏠<br>Home</button>
+    <button class="nav-item" data-screen="explore">🔍<br>Explore</button>
+    <button class="nav-item" data-screen="create">✍️<br>Create</button>
+    <button class="nav-item" data-screen="notifications">🔔<br>Alerts</button>
+    <button class="nav-item" data-screen="profile">👤<br>Profile</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
