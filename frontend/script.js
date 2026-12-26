@@ -3,7 +3,7 @@
 // PART 1 OF 3
 // ==========================================
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://blogspace-4ykl.onrender.com/api";
 
 // Application state
 let token = sessionStorage.getItem("blogspace_token");
